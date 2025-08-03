@@ -1,0 +1,68 @@
+body {
+  background-color: #0c1f2c;
+  font-family: 'Trebuchet MS', sans-serif;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.start-btn {
+  padding: 10px 20px;
+  background-color: #ffcc00;
+  border: none;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#cookie {
+  width: 100px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.fortune-container {
+  margin-top: 30px;
+  font-size: 20px;
+}
+
+#loader {
+  font-style: italic;
+  margin-top: 20px;
+}
+
+#message {
+  display: none;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.5s ease;
+}
+
+#message.reveal {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: yellow;
+  border-radius: 50%;
+  animation: fadeOut 1s forwards;
+  pointer-events: none;
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.5); }
+}
+body {
+  font-family: 'Press Start 2P', monospace;
+}
+body {
+  background-color: #0c1f2c;
+  background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+  background-repeat: repeat;
+  background-size: auto;
+}
